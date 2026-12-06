@@ -1,0 +1,28 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "The quiet beauty of starting over",
+      "author": "Cindy Lillibridge",
+      "category": "Lifestyle",
+      "content": "There is something quietly brave about beginning again. It does not always arrive with a grand plan or a sudden burst of confidence. Sometimes it looks like making your bed, opening the window, and deciding to give the day another chance.\n\nWe often imagine change as a dramatic turning point, but the most meaningful shifts are usually made of small choices. A new page, a slower morning, a conversation we have been putting off — each one is a way of making room for what comes next.\n\nStarting over does not mean the past was wasted. It means you have learned enough to take a different step.",
+      "mediaType": "image",
+      "mediaUrl": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1400&q=85",
+      "createdAt": "2026-12-04T10:30:00.000Z",
+      "likes": 128,
+      "readTime": 2
+    },
+    {
+      "id": "2",
+      "title": "A weekend in the mountains",
+      "author": "Dianne Russell",
+      "category": "Travel",
+      "content": "The best part of a weekend away is often the space it creates. The road gets quieter, the air feels different, and the usual rush begins to fall behind. We spent two days walking beside pine trees, finding little cafés, and watching the clouds move over the hills.\n\nI came home with photographs, a notebook full of small observations, and the reminder that a change of scenery can make familiar things feel new again.",
+      "mediaType": "image",
+      "mediaUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=85",
+      "createdAt": "2026-12-03T08:15:00.000Z",
+      "likes": 96,
+      "readTime": 2
+    }
+  ]
+}
