@@ -1,0 +1,326 @@
+{
+  "students": [
+    {
+      "id": "TIU-2401",
+      "name": "Aarav Sharma",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "aarav.sharma@example.com"
+    },
+    {
+      "id": "TIU-2402",
+      "name": "Diya Banerjee",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "diya.banerjee@example.com"
+    },
+    {
+      "id": "TIU-2403",
+      "name": "Rohan Das",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "rohan.das@example.com"
+    },
+    {
+      "id": "TIU-2404",
+      "name": "Ananya Roy",
+      "department": "Information Technology",
+      "semester": "5",
+      "section": "B",
+      "email": "ananya.roy@example.com"
+    },
+    {
+      "id": "TIU-2405",
+      "name": "Kabir Sen",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "kabir.sen@example.com"
+    },
+    {
+      "id": "TIU-2406",
+      "name": "Meera Ghosh",
+      "department": "Information Technology",
+      "semester": "3",
+      "section": "A",
+      "email": "meera.ghosh@example.com"
+    },
+    {
+      "id": "TIU-2407",
+      "name": "Ishaan Mukherjee",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "B",
+      "email": "ishaan.m@example.com"
+    },
+    {
+      "id": "TIU-2408",
+      "name": "Sara Dutta",
+      "department": "Electronics",
+      "semester": "3",
+      "section": "A",
+      "email": "sara.dutta@example.com"
+    },
+    {
+      "id": "TIU-2409",
+      "name": "Arjun Bose",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "arjun.bose@example.com"
+    },
+    {
+      "id": "TIU-2410",
+      "name": "Tara Chatterjee",
+      "department": "Information Technology",
+      "semester": "5",
+      "section": "B",
+      "email": "tara.c@example.com"
+    },
+    {
+      "id": "TIU-2411",
+      "name": "Neil Paul",
+      "department": "Electronics",
+      "semester": "3",
+      "section": "A",
+      "email": "neil.paul@example.com"
+    },
+    {
+      "id": "TIU-2412",
+      "name": "Riya Saha",
+      "department": "Computer Science",
+      "semester": "5",
+      "section": "A",
+      "email": "riya.saha@example.com"
+    },
+    {
+      "id": "DEPT007",
+      "name": "Piuli",
+      "department": "Information Technology",
+      "semester": "4",
+      "section": "B",
+      "email": "peaulighosh2272@gmail.com"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "studentId": "TIU-2401",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-2",
+      "studentId": "TIU-2402",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-3",
+      "studentId": "TIU-2403",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "A"
+    },
+    {
+      "id": "att-4",
+      "studentId": "TIU-2405",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "PL"
+    },
+    {
+      "id": "att-5",
+      "studentId": "TIU-2409",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "E"
+    },
+    {
+      "id": "att-6",
+      "studentId": "TIU-2412",
+      "date": "2026-12-01",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-7",
+      "studentId": "TIU-2401",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-8",
+      "studentId": "TIU-2402",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-9",
+      "studentId": "TIU-2403",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-10",
+      "studentId": "TIU-2405",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "A"
+    },
+    {
+      "id": "att-11",
+      "studentId": "TIU-2409",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-12",
+      "studentId": "TIU-2412",
+      "date": "2026-12-02",
+      "subject": "Database Management",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-13",
+      "studentId": "TIU-2401",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-14",
+      "studentId": "TIU-2402",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "A"
+    },
+    {
+      "id": "att-15",
+      "studentId": "TIU-2403",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-16",
+      "studentId": "TIU-2405",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-17",
+      "studentId": "TIU-2409",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P"
+    },
+    {
+      "id": "att-18",
+      "studentId": "TIU-2412",
+      "date": "2026-12-03",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "A"
+    },
+    {
+      "studentId": "TIU-2401",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P",
+      "id": "att-1796658937325-TIU-2401"
+    },
+    {
+      "studentId": "TIU-2409",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "P",
+      "id": "att-1796658937378-TIU-2409"
+    },
+    {
+      "studentId": "TIU-2402",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "A",
+      "id": "att-1796658937411-TIU-2402"
+    },
+    {
+      "studentId": "TIU-2405",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "E",
+      "id": "att-1796658937443-TIU-2405"
+    },
+    {
+      "studentId": "TIU-2412",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "A",
+      "id": "att-1796658937456-TIU-2412"
+    },
+    {
+      "studentId": "TIU-2403",
+      "date": "2026-12-07",
+      "subject": "Data Structures",
+      "semester": "5",
+      "section": "A",
+      "status": "PL",
+      "id": "att-1796658955910-TIU-2403"
+    }
+  ]
+}
